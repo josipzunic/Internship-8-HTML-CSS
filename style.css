@@ -1,0 +1,98 @@
+header {
+    text-align: center;
+    color: white;
+}
+
+header h1 {
+    font-size: 50px;
+    font-weight: bold;
+    margin: 0;
+    margin-bottom: 17px;
+}
+
+header span {
+    font-size: 17px;
+}
+
+header ul {
+    text-align: left;
+    margin-left: 43%;
+    font-size: 16px;
+    margin-top: 3px;
+    margin-bottom: 25px;
+}
+
+header li:hover {
+    cursor: pointer;
+}
+
+a {
+    color: #bb325d;
+}
+
+a:active {
+    color: #bb325d;
+}
+
+body {
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-bottom: 0px;
+    background-color: black;
+    font-family: "Roboto", sans-serif;
+}
+
+hr {
+    color: orange;
+}
+
+#main-1 {
+    background-color: rgb(243, 231, 209);
+    border: 10px solid rgb(248, 30, 212);
+}
+
+main h2 {
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 40px;
+}
+
+main p {
+    font-size: 25px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+main p+p {
+    margin-bottom: 10px;
+}
+
+#main-2 {
+    background-color: rgb(243, 231, 209);
+    border: 10px solid aqua;
+}
+
+#main-2 span {
+    font-family: monospace;
+    font-size: 20px;
+}
+
+#main-3 {
+    background-color: rgb(243, 231, 209);
+    border: 10px solid orange;
+}
+
+#main-3 img {
+    margin-left: 10px;
+    width: 550px;
+}
+
+footer {
+    text-align: center;
+    color: white;
+}
+
+marquee {
+    font-size: 13px;
+}
